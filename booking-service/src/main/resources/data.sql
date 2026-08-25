@@ -1,0 +1,2 @@
+-- Sample data for testing
+-- This file is automatically executed by Spring Boot on startup
