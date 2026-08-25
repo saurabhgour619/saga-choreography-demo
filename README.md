@@ -207,7 +207,3 @@ curl -X POST http://localhost:8081/api/bookings \
 ## Architecture Diagrams
 
 See [ARCHITECTURE.md](./ARCHITECTURE.md) for detailed architecture diagrams and sequence flows.
-
-## License
-
-MIT License
